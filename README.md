@@ -2,6 +2,10 @@
 
 A reference for concepts that are commonly confused. Examples are mostly C#/.NET, with Go used where it clarifies a concept better.
 
+## Detailed guides
+
+- [Background services in .NET](Docs/Background%20services%20in%20.NET%20wiki.md)
+
 ---
 
 ## 1. Process vs Thread
@@ -348,6 +352,8 @@ for item := range ch {
 ```
 
 Channels are especially good for **pipelines** (stage A produces → channel → stage B consumes → channel → stage C consumes) and for decoupling producer speed from consumer speed via bounded capacity (backpressure).
+
+In .NET, a `BackgroundService` runs work under the host's lifetime and can consume items from a `Channel<T>`. It doesn't automatically create a dedicated thread, and an in-memory queue doesn't survive a process restart.
 
 ---
 
