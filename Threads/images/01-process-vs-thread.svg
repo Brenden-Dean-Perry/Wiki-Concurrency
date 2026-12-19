@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" role="img" aria-label="A process contains shared memory used by all its threads, while each thread keeps its own private stack, registers and program counter."><rect width="100%" height="100%" fill="#ffffff"/>
+          <defs><marker id="arrP" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+            <polygon points="0,0 9,4.5 0,9" fill="#1a1d21"/></marker></defs>
+          <rect x="14" y="14" width="632" height="312" rx="14" fill="none" stroke="#1a1d21" stroke-width="1.5"/>
+          <text x="34" y="42" font-size="14" font-weight="700" fill="#1a1d21" font-family="Inter,sans-serif">Process (one private address space)</text>
+          <rect x="34" y="58" width="592" height="86" rx="10" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.5"/>
+          <text x="330" y="86" font-size="13" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="Inter,sans-serif">SHARED by all threads</text>
+          <text x="330" y="112" font-size="12.5" fill="#1a1d21" text-anchor="middle" font-family="Inter,sans-serif">heap  ·  global variables  ·  program code  ·  open files &amp; sockets</text>
+          <text x="330" y="131" font-size="11" fill="#5b6470" text-anchor="middle" font-family="Inter,sans-serif">one copy, visible to every thread at the same addresses</text>
+          <g font-family="JetBrains Mono,monospace">
+            <rect x="46" y="178" width="172" height="122" rx="9" fill="none" stroke="#1a1d21" stroke-width="1.3"/>
+            <rect x="244" y="178" width="172" height="122" rx="9" fill="none" stroke="#1a1d21" stroke-width="1.3"/>
+            <rect x="442" y="178" width="172" height="122" rx="9" fill="none" stroke="#1a1d21" stroke-width="1.3"/>
+          </g>
+          <g font-size="12.5" font-weight="700" fill="#1a1d21" text-anchor="middle" font-family="Inter,sans-serif">
+            <text x="132" y="200">Thread 1</text><text x="330" y="200">Thread 2</text><text x="528" y="200">Thread 3</text>
+          </g>
+          <g font-size="11.5" fill="#5b6470" text-anchor="middle" font-family="Inter,sans-serif">
+            <text x="132" y="228">private stack</text><text x="132" y="248">registers</text><text x="132" y="268">program counter</text>
+            <text x="330" y="228">private stack</text><text x="330" y="248">registers</text><text x="330" y="268">program counter</text>
+            <text x="528" y="228">private stack</text><text x="528" y="248">registers</text><text x="528" y="268">program counter</text>
+          </g>
+          <g stroke="#2563eb" stroke-width="1.4" marker-end="url(#arrP)" opacity="0.9">
+            <line x1="132" y1="178" x2="132" y2="148"/>
+            <line x1="330" y1="178" x2="330" y2="148"/>
+            <line x1="528" y1="178" x2="528" y2="148"/>
+          </g>
+        </svg>

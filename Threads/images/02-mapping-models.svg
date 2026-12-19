@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" role="img" aria-label="Three mapping models: many-to-one maps several user threads to one kernel thread, one-to-one gives each user thread its own kernel thread, and many-to-many multiplexes many user threads onto fewer kernel threads."><rect width="100%" height="100%" fill="#ffffff"/>
+          <defs><marker id="arrM" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+            <polygon points="0,0 8,4 0,8" fill="#1a1d21"/></marker></defs>
+          <g font-family="Inter,sans-serif" font-size="12.5" font-weight="700" fill="#1a1d21" text-anchor="middle">
+            <text x="117" y="24">Many-to-one</text><text x="350" y="24">One-to-one</text><text x="583" y="24">Many-to-many (M:N)</text>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="10.5" fill="#5b6470" text-anchor="middle">
+            <text x="117" y="40">no parallelism</text><text x="350" y="40">common today</text><text x="583" y="40">goroutines, virtual threads</text>
+          </g>
+          <!-- labels for rows -->
+          <g font-family="JetBrains Mono,monospace" font-size="10" fill="#5b6470">
+            <text x="8" y="90">user</text><text x="8" y="250">kernel</text>
+          </g>
+          <!-- Panel 1: many-to-one -->
+          <g>
+            <circle cx="77" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="117" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="157" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <rect x="104" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <g stroke="#1a1d21" stroke-width="1.2" marker-end="url(#arrM)">
+              <line x1="80" y1="96" x2="113" y2="230"/><line x1="117" y1="98" x2="117" y2="230"/><line x1="154" y1="96" x2="121" y2="230"/>
+            </g>
+          </g>
+          <!-- Panel 2: one-to-one -->
+          <g>
+            <circle cx="310" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="350" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="390" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <rect x="297" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <rect x="337" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <rect x="377" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <g stroke="#1a1d21" stroke-width="1.2" marker-end="url(#arrM)">
+              <line x1="310" y1="98" x2="310" y2="230"/><line x1="350" y1="98" x2="350" y2="230"/><line x1="390" y1="98" x2="390" y2="230"/>
+            </g>
+          </g>
+          <!-- Panel 3: many-to-many -->
+          <g>
+            <circle cx="533" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="568" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="603" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <circle cx="638" cy="84" r="13" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <rect x="542" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <rect x="602" y="232" width="26" height="26" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.4"/>
+            <g stroke="#1a1d21" stroke-width="1.2" marker-end="url(#arrM)">
+              <line x1="533" y1="97" x2="552" y2="230"/><line x1="568" y1="97" x2="557" y2="230"/>
+              <line x1="603" y1="97" x2="613" y2="230"/><line x1="638" y1="97" x2="620" y2="230"/>
+            </g>
+          </g>
+        </svg>

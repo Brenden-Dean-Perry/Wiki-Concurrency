@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="200" viewBox="0 0 680 200" role="img" aria-label="With Thread.Sleep the thread sits blocked and idle for the whole wait. With await Task.Delay the thread is released during the wait and runs other tasks, then the method continues afterwards."><rect width="100%" height="100%" fill="#ffffff"/>
+          <g font-family="JetBrains Mono,monospace" font-size="11.5" font-weight="600" fill="#1a1d21">
+            <text x="40" y="30">Thread.Sleep(1000)</text>
+            <text x="40" y="118">await Task.Delay(1000)</text>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+            <rect x="40" y="40" width="118" height="34" rx="6" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <text x="99" y="62" fill="#1a1d21">work</text>
+            <rect x="162" y="40" width="356" height="34" rx="6" fill="#fbe9e2" stroke="#c2410c" stroke-width="1.3" stroke-dasharray="5 3"/>
+            <text x="340" y="62" fill="#c2410c">blocked: thread sits idle, can't be used</text>
+            <rect x="522" y="40" width="118" height="34" rx="6" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <text x="581" y="62" fill="#1a1d21">work</text>
+
+            <rect x="40" y="128" width="118" height="34" rx="6" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <text x="99" y="150" fill="#1a1d21">work</text>
+            <rect x="162" y="128" width="356" height="34" rx="6" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.3"/>
+            <text x="340" y="150" fill="#2563eb">thread released: runs other tasks</text>
+            <rect x="522" y="128" width="118" height="34" rx="6" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/>
+            <text x="581" y="150" fill="#1a1d21">continue</text>
+          </g>
+          <line x1="40" y1="182" x2="640" y2="182" stroke="#1a1d21" stroke-width="1.2"/>
+          <text x="40" y="197" font-size="10.5" fill="#5b6470" font-family="Inter,sans-serif">time →  (the 1-second wait is the middle segment)</text>
+        </svg>

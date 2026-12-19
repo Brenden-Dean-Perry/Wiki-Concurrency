@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="178" viewBox="0 0 700 178" role="img" aria-label="On one core, tasks A and B interleave over time — concurrency. On two cores, A runs on one core while B runs on the other at the same time — parallelism."><rect width="100%" height="100%" fill="#ffffff"/>
+          <g font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1a1d21">
+            <text x="20" y="24">Concurrency — 1 core</text>
+            <text x="390" y="24">Parallelism — 2 cores</text>
+          </g>
+          <!-- left: interleave -->
+          <g font-family="JetBrains Mono,monospace" font-size="10" fill="#5b6470"><text x="20" y="66">core 1</text></g>
+          <g font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+            <rect x="70" y="48" width="60" height="30" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.2"/><text x="100" y="68" fill="#2563eb">A</text>
+            <rect x="132" y="48" width="60" height="30" rx="5" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/><text x="162" y="68" fill="#1a1d21">B</text>
+            <rect x="194" y="48" width="60" height="30" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.2"/><text x="224" y="68" fill="#2563eb">A</text>
+            <rect x="256" y="48" width="60" height="30" rx="5" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/><text x="286" y="68" fill="#1a1d21">B</text>
+          </g>
+          <line x1="70" y1="92" x2="320" y2="92" stroke="#1a1d21" stroke-width="1.2"/>
+          <text x="70" y="110" font-size="10.5" fill="#5b6470" font-family="Inter,sans-serif">one task at a time, switching fast</text>
+          <!-- right: parallel -->
+          <g font-family="JetBrains Mono,monospace" font-size="10" fill="#5b6470">
+            <text x="390" y="66">core 1</text><text x="390" y="116">core 2</text>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+            <rect x="440" y="48" width="200" height="30" rx="5" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.2"/><text x="540" y="68" fill="#2563eb">A</text>
+            <rect x="440" y="98" width="200" height="30" rx="5" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.2"/><text x="540" y="118" fill="#1a1d21">B</text>
+          </g>
+          <line x1="440" y1="142" x2="640" y2="142" stroke="#1a1d21" stroke-width="1.2"/>
+          <text x="440" y="160" font-size="10.5" fill="#5b6470" font-family="Inter,sans-serif">both tasks at the same instant</text>
+        </svg>

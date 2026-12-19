@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="190" viewBox="0 0 680 190" role="img" aria-label="A single core timeline alternating between Thread A and Thread B, with a context-switch gap between runs where one thread's state is saved and the other's is restored."><rect width="100%" height="100%" fill="#ffffff"/>
+          <line x1="24" y1="150" x2="656" y2="150" stroke="#1a1d21" stroke-width="1.5"/>
+          <text x="24" y="175" font-size="11" fill="#5b6470" font-family="Inter,sans-serif">time →</text>
+          <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
+            <rect x="30" y="70" width="150" height="58" rx="8" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.3"/>
+            <text x="105" y="104" fill="#2563eb">Thread A runs</text>
+            <rect x="262" y="70" width="150" height="58" rx="8" fill="#eef1f5" stroke="#1a1d21" stroke-width="1.3"/>
+            <text x="337" y="104" fill="#1a1d21">Thread B runs</text>
+            <rect x="494" y="70" width="150" height="58" rx="8" fill="#e3ecfd" stroke="#2563eb" stroke-width="1.3"/>
+            <text x="569" y="104" fill="#2563eb">Thread A runs</text>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="10.5" fill="#c2410c" text-anchor="middle" font-weight="600">
+            <text x="221" y="40">context</text><text x="221" y="53">switch</text>
+            <text x="453" y="40">context</text><text x="453" y="53">switch</text>
+          </g>
+          <g stroke="#c2410c" stroke-width="1.3" stroke-dasharray="4 3">
+            <line x1="200" y1="60" x2="242" y2="60"/><line x1="432" y1="60" x2="474" y2="60"/>
+          </g>
+          <g font-family="JetBrains Mono,monospace" font-size="9.5" fill="#5b6470" text-anchor="middle">
+            <text x="221" y="100">save A</text><text x="221" y="113">load B</text>
+            <text x="453" y="100">save B</text><text x="453" y="113">load A</text>
+          </g>
+        </svg>
